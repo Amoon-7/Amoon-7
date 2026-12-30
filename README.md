@@ -1,5 +1,5 @@
 <h1 align="center">Mohammed-Amine SALHI</h1>
-<p align="center">AI Engineer: industrial AI, MLOps, GenAI and agents</p>
+<p align="center">AI Engineer / Data Scientist: GenAI and agents, machine learning, MLOps</p>
 
 <p align="center">
   <a href="mailto:salhimohammedamine7@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white"></a>
@@ -8,29 +8,30 @@
 
 ## About
 
-AI Engineer graduating from Bordeaux-INP ENSEIRB-MATMECA (specialisation: Artificial Intelligence). I design, deploy and run AI solutions for industrial and scientific environments, and I go beyond proof of concept: reproducible pipelines, CI/CD, containerization, monitoring and drift tracking. I am also comfortable with LLMs, RAG and agents.
+AI Engineer, graduate of Bordeaux-INP ENSEIRB-MATMECA (specialisation: Artificial Intelligence). I build LLM agents and RAG systems, train ML models on real-world data, and take them to deployment: reproducible pipelines, CI/CD, containers, monitoring and rigorous evaluation.
 
-Open to full-time roles (AI / ML / Data Engineer).
+Open to full-time roles (AI / ML / Data).
 
 ## Experience
 
-**Ekydra by Veolia** (2026, 6 months): Data Scientist / ML Engineer on BASS, the Bio-Acoustic Soil Scanner.
-- Audio classification pipeline on very weak, noisy and imbalanced acoustic signals: event detection, automatic labelling, HDBSCAN cleaning, augmentation, SVM / Random Forest, PANNs and Wav2Vec2 transfer learning, custom PyTorch CRNN. Best result: **F1 = 0.731, ROC-AUC = 0.935**.
-- Bias identified and corrected, leak-free group-based evaluation, statistical validation.
-- LLM agent system (RAG, MCP, LangGraph) over internal documentation.
-- Deployment: AWS, Databricks, FastAPI, Docker, MLflow, DVC, GitLab CI/CD, Grafana monitoring, Streamlit.
+**Ekydra by Veolia** (2026, 6 months): AI Engineer / Data Scientist on BASS, the Bio-Acoustic Soil Scanner.
+- **Agentic system:** LLM agents with LangGraph, LangChain, DeepAgents and MCP (Anthropic and OpenAI APIs), including an agent built on the NatureLM audio-language model; n8n automations.
+- **RAG over internal documentation:** vectorless retrieval with PageIndex, improved through ablation studies; explored prompt caching to reduce latency and cost.
+- **Acoustic detection:** redesigned the soil fauna detection pipeline on very noisy, imbalanced signals (**F1 = 0.731, ROC-AUC = 0.935**), with leak-free evaluation.
+- **Delivery:** FastAPI, Docker, GitLab CI/CD, Airflow, AWS, Databricks, MLflow, DVC, Grafana.
 
-**Bordeaux Astrophysics Laboratory** (2025, 4 months): Data Engineering and Scientific Computing on the ALMA project.
-- Real-time scientific data pipelines (Python, PySpark, MySQL, MongoDB) and an AI classification pipeline on Databricks and AWS.
-- Containerized processing components on an HPC platform (C/Linux, Intel Agilex 7 FPGA, ARM).
+**Bordeaux Astrophysics Laboratory** (2025, 4 months): Data Engineering and Machine Learning on the ALMA project.
+- Real-time scientific data pipelines (Python, PySpark, MySQL, MongoDB) and automatic image classification on Databricks and AWS.
+- Containerized processing components on an HPC platform (Linux).
 
 ## Projects
 
-- **[Job Copilot](https://github.com/Amoon-7/Job-Copilot)** (2026): LangGraph agent with PostgreSQL / pgvector semantic search, LLM reranking, answer verification, structured outputs (Pydantic), FastAPI, Langfuse tracing and evaluations, CI.
-- **[TRACE-MAS](https://github.com/Amoon-7/Tracemas)** (2026): replay-verified explanations for multi-agent LLM chains. On simulated agents: F1 = 1.00 vs. 0.84 for self-generated justifications, with 3 to 4 times fewer replays. Real-LLM validation pending.
-- **DefectScope** (2025): industrial visual anomaly detection with PatchCore and PaDiM (PyTorch). DVC, MLflow, Hydra, FastAPI, Docker Compose, GitHub Actions, drift tracking with Grafana.
-- **Proditec, industrial document assistant** (2025): RAG with OCR, ChromaDB, LangChain, Mistral 7B via Ollama deployed on GPU cloud. Search time cut from 60 min to under 20 s.
-- **PACEA, 2D to 3D computer vision** (2025): LoRA fine-tuning of SAM and YOLO, IoU improved by 37%.
+- **[Job Copilot](https://github.com/Amoon-7/Job-Copilot)**: LangGraph agent for job-offer analysis and application drafting, with result verification. pgvector search, reranking, FastAPI, Langfuse tracing and evaluations, CI.
+- **[TRACE-MAS](https://github.com/Amoon-7/Tracemas)**: replay-verified explanations for multi-agent LLM chains. On simulated agents: F1 = 1.00 vs. 0.84 for self-generated justifications, with 3 to 4 times fewer replays. Real-LLM validation pending.
+- **Ringo**: local AI assistant (Ollama, LangGraph, MCP, FastAPI, Next.js) with human approval before actions, a tool access policy, an audit log and automated tests.
+- **Proditec, industrial document assistant**: RAG with OCR, ChromaDB, LangChain and Mistral 7B, with sourced answers. Search time cut from 60 min to under 20 s.
+- **DefectScope**: industrial visual anomaly detection with PatchCore and PaDiM (PyTorch). DVC, MLflow, Hydra, FastAPI, Docker Compose, GitHub Actions, drift tracking.
+- **PACEA, 2D to 3D computer vision**: LoRA fine-tuning of SAM and YOLO detection, IoU improved by 37%.
 
 ## Skills
 
@@ -41,12 +42,17 @@ Open to full-time roles (AI / ML / Data Engineer).
 ![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-**ML and LLM**  
+**GenAI and agents**  
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+
+DeepAgents, MCP, RAG, PageIndex, LlamaIndex, Langfuse, n8n, NatureLM
+
+**Machine learning**  
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 
 **MLOps and deployment**  
 ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
@@ -54,9 +60,10 @@ Open to full-time roles (AI / ML / Data Engineer).
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![DVC](https://img.shields.io/badge/DVC-945DD6?style=flat-square&logo=dvc&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
 
-**Also**: Hydra, Langfuse, Pydantic, PostgreSQL, MongoDB, ChromaDB, Databricks, AWS, Linux, Git.
+**Also**: Hydra, Pydantic, PostgreSQL, pgvector, MongoDB, ChromaDB, PySpark, Databricks, AWS, Linux, Git.
 
 ## Education
 
